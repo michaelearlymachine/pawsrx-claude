@@ -1,17 +1,17 @@
 ---
 name: ask-a-vet
-description: Send a pet owner's question to the independent veterinarians who answer on PawsRx Ask a Vet, with the answer sent back by email. Use when the user wants a veterinarian to answer a question about their dog, cat or other pet. Works from any country.
+description: Send a pet owner's question to the independent veterinarians who answer on PawsRx Ask a Vet, with the answer sent back by email. Use when the user wants a veterinarian to answer a question about their dog, cat or other pet. For owners in the United States.
 ---
 
 # Ask a Vet with PawsRx
 
-Ask a Vet passes a pet owner's question to the independent veterinarians who answer on PawsRx. When a veterinarian answers, the answer is emailed to the owner. It works from any country and needs the owner's name and email address.
+Ask a Vet passes a pet owner's question to the independent veterinarians who answer on PawsRx. When a veterinarian answers, the answer is emailed to the owner. It is for owners in the United States and needs the owner's name and email address.
 
 ## Sending a question
 
 1. Ask the owner for their name and email address. Use only details they gave.
 2. Call `ask_a_vet` with:
-   - `question`: the owner's question in their own words, with any details they gave.
+   - `question`: what the owner wants to ask: the animal, what is happening and for how long.
    - `owner_name` and `owner_email`.
    - `pet_name` and `species` if they gave them.
 3. It returns a reference that starts with `pawsrx-q-`. Tell the owner the question has been sent and the veterinarian's answer will be emailed to them.

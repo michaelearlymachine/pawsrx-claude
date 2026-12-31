@@ -50,7 +50,7 @@ Write (Claude asks you before it runs one):
 
 ## Coverage
 
-The directory, prices and appointment requests cover the United States. Ask a Vet works from any country.
+The directory, prices, appointment requests and Ask a Vet cover the United States.
 
 ## Support
 
